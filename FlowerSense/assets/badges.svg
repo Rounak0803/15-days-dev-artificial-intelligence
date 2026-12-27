@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="766" height="36" viewBox="0 0 766 36">
+<rect x="0" width="146" height="36" rx="7" fill="#24547d"/><text x="73.0" y="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="white" font-size="16">Python 3.10+</text>
+<rect x="156" width="98" height="36" rx="7" fill="#504490"/><text x="205.0" y="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="white" font-size="16">Pandas</text>
+<rect x="264" width="141" height="36" rx="7" fill="#076763"/><text x="334.5" y="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="white" font-size="16">Scikit-learn</text>
+<rect x="415" width="190" height="36" rx="7" fill="#a24310"/><text x="510.0" y="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="white" font-size="16">Jupyter Notebook</text>
+<rect x="615" width="151" height="36" rx="7" fill="#2b5846"/><text x="690.5" y="24" font-family="DejaVu Sans,sans-serif" text-anchor="middle" fill="white" font-size="16">Beginner</text>
+</svg>

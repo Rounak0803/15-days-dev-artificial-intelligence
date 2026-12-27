@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<title>FlowerSense — Flower species classification</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".35">
+<stop stop-color="#102d25"/>
+<stop offset="1" stop-color="#275842"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="1600" height="500" rx="0" fill="url(#bg)"/>
+<path d="M1202 521 Q1111 351 1236 216" fill="none" stroke="#9ddeaf" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1168 448Q932 450 921 286Q1099 273 1168 448M1170 405Q1250 335 1422 345Q1338 501 1170 405" fill="#9ddeaf" stroke="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M966 322L1168 448M1170 405L1372 369" fill="none" stroke="#275842" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(0 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#af8ddb" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(45 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#e1c3ff" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(90 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#af8ddb" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(135 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#e1c3ff" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(180 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#af8ddb" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(225 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#e1c3ff" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(270 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#af8ddb" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(315 1236 201)">
+<path d="M1236 201C1055 135 1204 -49 1270 68Q1316 145 1236 201" fill="#e1c3ff" stroke="#275842" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1236 201Q1213 134 1236 76" fill="none" stroke="#886cb8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="1236" cy="201" r="48" fill="#ffd474"/>
+<circle cx="1236" cy="201" r="25" fill="#774960"/>
+<path d="M1450 48h34m-17 0v287m-17 0h34M1008 50h-74v160h74" fill="none" stroke="#f7fcff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1490" y="200" fill="#f7fcff" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="600">cm</text>
+<text x="88" y="116" fill="#9ddeaf" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="600">BOTANY     /     SPECIMEN STUDIES</text>
+<text x="80" y="251" fill="#f7fcff" font-family="DejaVu Sans, sans-serif" font-size="100" font-weight="700">FlowerSense</text>
+<text x="87" y="315" fill="#9ddeaf" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="400">Flower species classification</text>
+<path d="M88 395h59" fill="none" stroke="#e1c3ff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="166" y="404" fill="#e1c3ff" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="600">K-NEAREST NEIGHBORS</text>
+</svg>
