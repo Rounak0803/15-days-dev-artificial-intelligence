@@ -1,1 +1,1 @@
-"""Unit tests package for FlowerSense."""
+"""FlowerSense source package."""
