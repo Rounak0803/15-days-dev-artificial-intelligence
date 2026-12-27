@@ -1,1 +1,0 @@
-"""FlowerSense source package."""
